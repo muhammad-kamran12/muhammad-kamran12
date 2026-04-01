@@ -33,7 +33,7 @@ With over six years of experience in the software industry, I have transitioned 
 
 I am open to technical discussions regarding AI orchestration, autonomous agents, and enterprise data strategy.
 
-LinkedIn: https://www.linkedin.com/in/muhammad-kamran-19222811a/
+LinkedIn: [Muhammad Kamran](https://www.linkedin.com/in/muhammad-kamran-19222811a/)
 
 ---
 Engineering autonomy through data integrity and intelligent design.
